@@ -1,0 +1,81 @@
+import { Project } from "@/lib/types";
+
+export const projects: Project[] = [
+  {
+    title: "UE Campus",
+    slug: "ue-campus",
+    category: "commercial",
+    year: "2025",
+    client: "University of Europe for Applied Sciences",
+    services: ["Videography", "Editing", "Color"],
+    featured: true,
+    shortDescription: "A campus film capturing everyday rhythm, architecture, and the energy of student life.",
+    fullDescription:
+      "Produced for the University of Europe for Applied Sciences, this piece is focused on atmosphere and movement across the campus grounds. The goal was to feel present and human rather than institutional.",
+    heroMediaType: "image",
+    heroMediaUrl: "/mock/work-ue-campus.jpg",
+    thumbnailUrl: "/mock/work-ue-campus.jpg",
+    videoUrl: "/videos/ue-campus.mp4",
+    videoOrientation: "landscape",
+    gallery: [],
+    credits: ["Videography", "Editing", "Color Grading"],
+  },
+  {
+    title: "UE Graduation",
+    slug: "ue-graduation",
+    category: "event",
+    year: "2025",
+    client: "University of Europe for Applied Sciences",
+    services: ["Videography", "Editing"],
+    featured: true,
+    shortDescription: "A graduation ceremony documented with warmth, intimacy, and editorial restraint.",
+    fullDescription:
+      "A ceremony film for the University of Europe, capturing the emotion and atmosphere of graduation day. Shot to feel close and personal rather than merely documentary.",
+    heroMediaType: "image",
+    heroMediaUrl: "/mock/work-ue-graduation.jpg",
+    thumbnailUrl: "/mock/work-ue-graduation.jpg",
+    videoUrl: "/videos/ue-graduation.mp4",
+    videoOrientation: "portrait",
+    gallery: [],
+  },
+  {
+    title: "VR Experience",
+    slug: "vr-experience",
+    category: "commercial",
+    year: "2025",
+    services: ["Creative Direction", "Videography", "Editing"],
+    featured: true,
+    shortDescription: "A visual exploration of immersive technology, captured with a cinematic lens.",
+    fullDescription:
+      "A short piece at the intersection of physical and virtual space. Focused on light, gesture, and the human relationship to emerging technology.",
+    heroMediaType: "image",
+    heroMediaUrl: "/mock/work-vr-lab.jpg",
+    thumbnailUrl: "/mock/work-vr-lab.jpg",
+    videoUrl: "/videos/vr-experience.mp4",
+    videoOrientation: "portrait",
+    gallery: [],
+  },
+  {
+    title: "Entropie Festival",
+    slug: "entropie-festival",
+    category: "music",
+    year: "2025",
+    client: "Entropie",
+    services: ["Videography", "Editing", "Campaign Cutdowns"],
+    featured: true,
+    shortDescription: "A festival film built around energy, atmosphere, and movement after dark.",
+    fullDescription:
+      "A multi-day shoot capturing the raw energy and visual character of Entropie Festival. The edit leans into rhythm, light, and crowd texture to feel immersive rather than observational.",
+    heroMediaType: "image",
+    heroMediaUrl: "/mock/work-entropie-atmosphere.jpg",
+    thumbnailUrl: "/mock/work-entropie-atmosphere.jpg",
+    videoUrl: "/videos/entropie-festival.mp4",
+    videoOrientation: "landscape",
+    gallery: [
+      "/mock/work-entropie.jpg",
+    ],
+    credits: ["Videography", "Editing", "Post-production"],
+  },
+];
+
+export const featuredProjects = projects.filter((project) => project.featured);
